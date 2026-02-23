@@ -1,4 +1,4 @@
-# Projeto de Estatística Aplicada
+# Projeto de Mineração de Dados
 
 ## 🧑‍💻 Autor
 - Arthur Siqueira (202121250031) - arthur.siqueira@academico.ifpb.edu.br 
