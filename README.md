@@ -3,7 +3,7 @@
 ## 🧑‍💻 Autor
 - Arthur Siqueira (202121250031) - arthur.siqueira@academico.ifpb.edu.br 
 
-## 🎯 Tema e Motivação  
+## 🎯 Motivação  
 Este projeto tem como objetivo classificar ações negociadas na B3 (Brasil, Bolsa, Balcão) em perfis de risco — conservadoras, moderadas ou agressivas — com base em indicadores como retorno médio e volatilidade anual. A partir dessa classificação, serão criadas carteiras de investimento simuladas, cujos desempenhos serão avaliados ao longo dos anos.
 
 A motivação está no desafio enfrentado por investidores (especialmente iniciantes) ao selecionar ativos com base em seu perfil de risco. A aplicação de técnicas estatísticas e de agrupamento permite a construção de uma análise quantitativa clara e objetiva, contribuindo para decisões de investimento mais embasadas e conscientes.
